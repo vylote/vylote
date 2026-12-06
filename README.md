@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/profile-name.en.svg" alt="A Little About Me" width="520" /></h1>
+<h1 align="center"><img src="assets/profile-name.en.svg" alt="Le Thanh Vy" width="520" /></h1>
 
 <p align="center">
   <em>You're an amazing guy</em>
@@ -10,18 +10,10 @@
 </p>
 
 <p align="left">
-  <a href="mailto:antran064969@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/thanh-vy-55b5a5375/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/thanhvy280205">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://github.com/vylote">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
+  <a href="mailto:antran064969@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/thanh-vy-55b5a5375/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/thanhvy280205"><img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
+  <a href="https://github.com/vylote"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -29,7 +21,7 @@
 ### 1. ABOUT ME
 
 <p align="justify">
-  &emsp;Hi, I'm <strong>Le Thanh Vy</strong>, a final-year Information Technology student at the <strong>University of Transport and Communications (UTC)</strong>. I completed a <strong>2-month internship</strong> at <strong><a href="https://softdreams.vn/">SoftDreams</a></strong> (<strong>August–September 2026</strong>) and currently work there as a <strong>contract developer</strong> (<strong>since October 2026</strong>).
+  &emsp;Hi, I'm <strong>Le Thanh Vy</strong>, a final-year Information Technology student at the <strong>University of Transport and Communications (UTC)</strong>. I completed a <strong>4-month internship</strong> at <strong><a href="https://softdreams.vn/">SoftDreams</a></strong> (<strong>February–May 2026</strong>) and currently work there as a <strong>Java backend developer on a contract basis</strong> (<strong>since June 2026</strong>).
 </p>
 
 <p align="justify">
@@ -143,8 +135,8 @@
 ### 4. GITHUB STATS
 
 <p align="center">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=vylote&show_icons=true&icon_color=00FFD9&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&rank_icon=github" width="49%" />
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vylote&layout=compact&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&langs_count=6" width="36%" />
+  <img alt="GitHub statistics" src="https://github-readme-stats-fast.vercel.app/api?username=vylote&show_icons=true&icon_color=00FFD9&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&rank_icon=github" width="49%" />
+  <img alt="Most used languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vylote&layout=compact&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&langs_count=6" width="36%" />
 </p>
 
 ---

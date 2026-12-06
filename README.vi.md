@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/profile-name.svg" alt="Đôi nét về tôi" width="520" /></h1>
+<h1 align="center"><img src="assets/profile-name.svg" alt="Lê Thanh Vy" width="520" /></h1>
 
 <p align="center">
   <em>Mày là một gã vô cùng tuyệt vời</em>
@@ -10,18 +10,10 @@
 </p>
 
 <p align="left">
-  <a href="mailto:antran064969@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/thanh-vy-55b5a5375/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/thanhvy280205">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://github.com/vylote">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
+  <a href="mailto:antran064969@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/thanh-vy-55b5a5375/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/thanhvy280205"><img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
+  <a href="https://github.com/vylote"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -29,7 +21,7 @@
 ### 1. VỀ MÌNH
 
 <p align="justify">
-  &emsp;Chào mọi người, mình là <strong>Lê Thanh Vy</strong>, sinh viên năm 4 ngành Công nghệ thông tin tại <strong>Đại học Giao thông Vận tải (UTC)</strong>. Mình đã <strong>thực tập 2 tháng</strong> tại <strong><a href="https://softdreams.vn/">SoftDreams</a></strong> (<strong>08/2026–09/2026</strong>) và hiện làm developer ở đây với vai trò <strong>cộng tác viên</strong> (<strong>từ 10/2026 đến nay</strong>).
+  &emsp;Chào mọi người, mình là <strong>Lê Thanh Vy</strong>, sinh viên năm 4 ngành Công nghệ thông tin tại <strong>Đại học Giao thông Vận tải (UTC)</strong>. Mình đã <strong>thực tập 4 tháng</strong> tại <strong><a href="https://softdreams.vn/">SoftDreams</a></strong> (<strong>02/2026–05/2026</strong>) và hiện làm <strong>cộng tác viên phát triển backend Java</strong> tại đây (<strong>từ 06/2026 đến nay</strong>).
 </p>
 
 <p align="justify">
@@ -143,8 +135,8 @@
 ### 4. GITHUB STATS
 
 <p align="center">
-  <img alt="Thống kê GitHub" src="https://github-readme-stats.vercel.app/api?username=vylote&show_icons=true&icon_color=00FFD9&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&rank_icon=github" width="49%" />
-  <img alt="Ngôn ngữ sử dụng nhiều nhất" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vylote&layout=compact&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&langs_count=6" width="36%" />
+  <img alt="Thống kê GitHub" src="https://github-readme-stats-fast.vercel.app/api?username=vylote&show_icons=true&icon_color=00FFD9&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&rank_icon=github" width="49%" />
+  <img alt="Ngôn ngữ sử dụng nhiều nhất" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vylote&layout=compact&title_color=00FFD9&text_color=DCE7F2&bg_color=0D1520&hide_border=true&langs_count=6" width="36%" />
 </p>
 
 ---
