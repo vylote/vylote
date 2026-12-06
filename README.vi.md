@@ -130,7 +130,7 @@
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-24292F?style=flat&logo=springboot&logoColor=6DB33F) ![React](https://img.shields.io/badge/React-24292F?style=flat&logo=react&logoColor=61DAFB) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-24292F?style=flat&logo=rabbitmq&logoColor=FF6600) ![Socket.IO](https://img.shields.io/badge/Socket.IO-24292F?style=flat&logo=socketdotio&logoColor=F0F0F0) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat&logo=docker&logoColor=2496ED) ![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-24292F?style=flat&logo=redis&logoColor=FF4438)
 
-#### [Multi-platform English Learning System](https://github.com/vylote/english-learning)
+#### [AnhLingo](https://github.com/vylote/anhlingo)
 
 <p align="justify">
   Hệ thống học tiếng Anh đa nền tảng gồm web React, backend Node.js và ứng dụng Android native. Chấm bài tự động qua Groq AI, xử lý bất đồng bộ với Kafka.

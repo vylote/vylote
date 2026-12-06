@@ -1,0 +1,167 @@
+\documentclass[11pt, letterpaper]{article}
+\usepackage[letterpaper, margin=0.5in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{mdwlist}
+\usepackage[default]{lato}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\DeclareFontFamily{U}{fontawesomeOne}{}
+\DeclareFontShape{U}{fontawesomeOne}{m}{n}
+{<-> FontAwesome--fontawesomeone}{}
+\DeclareRobustCommand\FAone{\fontencoding{U}\fontfamily{fontawesomeOne}\selectfont}
+\usepackage[hidelinks]{hyperref} % load last
+\pagestyle{empty}
+\setlength{\tabcolsep}{0em}
+
+% format two pieces of text, one left aligned and one right aligned
+\newcommand{\headerrow}[2]{\begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+	#1 & #2 \\
+\end{tabular*}}
+
+\begin{document}
+	\begin{center}
+		{\LARGE \textbf{Lê Thanh Vy}}\\ Hanoi, Vietnam
+		\vspace{0.05cm}
+		\\ \raisebox{-0.2\height}{\Large \faPhoneSquare} \ \ (+84) 343-238-074
+		\hfill \raisebox{-0.2\height}{\Large \faEnvelopeSquare} \ \ \href{mailto:antran064969@gmail.com}{antran064969@gmail.com}
+		\hfill \raisebox{-0.2\height}{\Large \faGithubSquare} \ \ \href{https://github.com/vylote}{github.com/vylote}
+	\end{center}
+
+	\hrule
+	\vspace{-1em}
+	\subsection*{\Large Summary}
+	Java backend developer building \textbf{Spring Boot} REST APIs for digital identity
+	and document preservation. Experience with SQL query tuning, event-driven services,
+	and Angular integration. Expected graduation: June 2027.
+	\vspace{0.8em}
+	\hrule
+	\vspace{-1em}
+	\subsection*{\Large Experience}
+
+	\renewcommand{\labelitemi}{}
+	\renewcommand{\labelitemii}{$\bullet$}
+	\begin{itemize}[leftmargin=1em]
+		\parskip=0.1em
+
+		\item \headerrow {\textbf{Softdreams Technology Investment and Trading Joint Stock Company}}
+			{\textbf{Hanoi, Vietnam}}
+
+			\vspace{0.2em}
+			\headerrow {\emph{Backend Java Developer}} {\emph{August 2026 -- Present}}
+			\begin{itemize*}
+				\item Developed core backend services for an enterprise-grade digital preservation
+				and data integrity platform handling 100K+ high-integrity legal
+				documents. \item Integrated \textbf{VNeID}, Vietnam's national digital identity
+				system, into document delivery and preservation workflows. Connected the
+				\textbf{Angular} submission form to Spring Boot via server-sent events, added
+				status recovery after disconnects, and made retries idempotent to
+				prevent duplicate submissions and quota charges. \item Engineered the \textbf{Message
+				Ingestion \& Validation Pipeline}: processed multi-format inputs (Binary
+				\& XML), bound documents with digital signature receipts into tamper-proof
+				evidence groups, and optimized parallel streaming uploads to \textbf{MinIO},
+				reducing ingestion latency by 30\%. \item Architected the \textbf{Automated
+				Timestamp Lifecycle Pipeline}: built scheduled background workers to monitor
+				certificate validity and revocation lists (CRLs); enforced strict
+				\textbf{idempotency} to eliminate 100\% of duplicate records while
+				preserving initial proof-of-existence. \item Implemented the \textbf{Cryptographic
+				Upgrade Engine using Merkle Trees}: dynamically reconstructed hash trees
+				to migrate digests from \textbf{SHA-256 to SHA-512} without data
+				mutation; guarded against cryptographic downgrade attacks and optimized verification
+				to $\mathcal{O}(\log N)$. \item Maintained tests with \textbf{JUnit, Mockito,
+				and Postman}, achieving 85\%+ coverage across core cryptographic modules.
+			\end{itemize*}
+
+			\vspace{0.3em}
+			\headerrow {\emph{Backend Java Intern}} {\emph{June 2026 -- August 2026}}
+			\begin{itemize*}
+				\item Trained in \textbf{Angular}, \textbf{PKI}, and cryptography fundamentals,
+				and studied \textbf{ETSI EN 319 522} (electronic registered delivery) to
+				support work on document delivery and preservation workflows. \item
+				Prepared technical reports on \textbf{Clean Code}, \textbf{Spring Boot},
+				\textbf{Angular}, \textbf{JHipster}, and \textbf{PKI}, presented to the
+				team. \item Designed REST APIs for tenant subscriptions and quota enforcement;
+				added indexes in \textbf{MariaDB}. \item Documented VNeID API flows, retry
+				behavior, and deployment checks. \item Worked in a \textbf{Scrum} team
+				with DevOps and QA on releases; wrote unit and API tests with \textbf{JUnit,
+				Mockito, and Postman}.
+			\end{itemize*}
+	\end{itemize}
+
+	\hrule
+	\vspace{-1em}
+	\subsection*{\Large Projects}
+
+	\begin{itemize}[leftmargin=1em]
+		\parskip=0.1em
+
+		\item \headerrow {\textbf{Multi-Vendor E-Commerce Platform} \ $|$ \ \href{https://github.com/vylote/ecommerce_project}{\faGithub\ \underline{GitHub}}}
+			{\emph{June 2026 -- August 2026}}
+			\begin{itemize*}
+				\item Architected a high-concurrency multi-vendor marketplace featuring a
+				real-time cart engine, flexible multi-dimensional SKU variant modeling, and
+				an asynchronous event-driven order processing pipeline. \item Designed
+				and optimized a 3NF relational schema of 20+ tables for hierarchical categories
+				and SKU variant matrices; enforced consistent database migrations across
+				environments using \textbf{Flyway}. \item Eliminated N+1 queries on
+				paginated product reviews in \textbf{MySQL 8.0} by fetching reviewer details
+				with a JPQL \texttt{JOIN FETCH}. The query also supports filtering by star
+				rating. \item Engineered a hybrid authentication and distributed session
+				architecture: deployed stateless \textbf{JWT} in HttpOnly secure cookies
+				to mitigate XSS/CSRF, integrated a \textbf{Redis Token Blacklist}
+				enabling remote session revocation and force logout in $O(1)$, and incorporated
+				\textbf{Google OAuth 2.0} with automated account linking. \item Architected
+				an asynchronous order lifecycle pipeline using \textbf{RabbitMQ Per-Message
+				TTL + Dead Letter Exchange (DLX)}: eliminated scheduled DB polling by auto-canceling
+				unpaid orders and restoring inventory, cutting peak DB query load by 80\%.
+				\item Decoupled multi-channel alerts via \textbf{RabbitMQ Fanout
+				Exchange} feeding dedicated queues for Email, SMS, and an autonomous \textbf{Node.js
+				+ Socket.IO microservice}; isolated heavy SMTP I/O (5--7s latency) to
+				keep checkout API response time $<100$ms, and instrumented with \textbf{Spring
+				AOP} for consumer latency and ACK tracking. \item Architected an
+				extensible payment subsystem utilizing the \textbf{Strategy pattern} for
+				\textbf{VNPay} integration with idempotent verification; set up \textbf{GitHub
+				Actions CI/CD} for automated build-and-test runs and integrated \textbf{Gmail
+				SMTP OTP} with Redis TTL to prevent bot registration.
+			\end{itemize*}
+	\end{itemize}
+
+	\hrule
+	\vspace{-1em}
+	\subsection*{\Large Skills}
+
+	\hyphenpenalty=1000
+	\begin{itemize}[leftmargin=1em,noitemsep]
+		\item \textbf{Languages \& Frameworks:} Java, Spring Boot (Data JPA, AOP), TypeScript,
+			Angular, JavaScript
+
+		\item \textbf{Databases \& Storage:} MySQL, MariaDB, PostgreSQL, Oracle,
+			MongoDB (audit logs), Redis, MinIO, Flyway
+
+		\item \textbf{Architecture \& Messaging:} Microservices, Event-Driven Architecture,
+			RESTful API, Kafka, RabbitMQ
+
+		\item \textbf{Security \& Cryptography:} Spring Security, JWT, OAuth 2.0, PKI,
+			Digital Signatures
+
+		\item \textbf{DevOps, Testing \& Tools:} Docker, Docker Compose (Domibus Red/Blue),
+			Git, Maven, CI/CD, Linux, JUnit, Mockito, Postman, Codex (AI-assisted code
+			review)
+
+		\item \textbf{Core:} Data Structures \& Algorithms, OOP, SOLID, Design Patterns
+
+		\item \textbf{English:} Basic conversation and technical reading.
+	\end{itemize}
+
+	\hrule
+	\vspace{-1em}
+	\subsection*{\Large Education}
+
+	\begin{itemize}[leftmargin=1em]
+		\parskip=0.1em
+
+		\item \headerrow {\textbf{University of Transport and Communications}} {\textbf{Hanoi, Vietnam}}
+			\headerrow {\emph{B.S. Information Technology} (\textbf{GPA:} 3.61/4.00)} {\emph{September 2023 -- June 2027}}
+	\end{itemize}
+\end{document}
